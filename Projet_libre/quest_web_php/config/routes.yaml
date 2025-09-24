@@ -1,0 +1,16 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+
+api_login_check:
+    path: /authenticate
+
+create_address:
+    path: /address
+    controller: App\Controller\AddressController::createAddress
+
+get_address_by_id:
+    path: /address/{id}
+    controller: App\Controller\AddressController::getAddressById
